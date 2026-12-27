@@ -12,7 +12,7 @@
 
 ## Zenodo
 
-DOI: *pending*
+DOI: [10.5281/zenodo.25693965](https://doi.org/10.5281/zenodo.25693965)
 
 ## Related
 
